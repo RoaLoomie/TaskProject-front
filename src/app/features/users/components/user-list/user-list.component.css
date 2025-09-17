@@ -1,0 +1,21 @@
+.user-list-container{
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.loading{
+    font-style: italic;
+    color:#666
+}
+
+.error{
+    color:red;
+    font-weight: bold;
+}
+
+.users-grid{
+    display: flex;
+    flex-direction: column;
+    gap:0.5rem;
+}
